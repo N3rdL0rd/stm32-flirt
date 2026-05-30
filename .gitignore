@@ -1,0 +1,9 @@
+dumpsig
+pelf
+pelf.rtb
+sigmake
+*.exc
+*.pat
+*.sig
+*.a
+*.o
